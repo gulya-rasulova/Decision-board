@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decision Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Decision Board</h1>
+        <button id="themeToggle" class="icon-btn" title="Qaranlıq/Aydınlıq rejim" aria-label="Rejimi dəyiş">🌙</button>
+      </div>
+
+      <form id="newDecisionForm" class="new-decision-form">
+        <input
+          type="text"
+          id="newDecisionInput"
+          placeholder="Yeni sual (məs: Harada oxuyum?)"
+          maxlength="80"
+          required
+        />
+        <button type="submit" class="btn-primary">+ Yeni qərar</button>
+      </form>
+
+      <div id="decisionList" class="decision-list"></div>
+    </aside>
+
+    
+    <main class="main-content">
+      <div id="emptyState" class="empty-state">
+        <p class="empty-icon">🧭</p>
+        <h2>Hələ qərar seçilməyib</h2>
+        <p>Soldan yeni bir sual yaradın və ya mövcud qərarlardan birini seçin.</p>
+      </div>
+
+      <section id="decisionView" class="decision-view hidden">
+        <div class="decision-header">
+          <div>
+            <h2 id="activeDecisionTitle"></h2>
+            <p id="activeDecisionMeta" class="meta-text"></p>
+          </div>
+          <div class="header-actions">
+            <button id="editDecisionBtn" class="btn-secondary">Redaktə</button>
+            <button id="deleteDecisionBtn" class="btn-danger">Sil</button>
+          </div>
+        </div>
+
+        <form id="addOptionForm" class="add-option-form">
+          <input
+            type="text"
+            id="newOptionInput"
+            placeholder="Yeni seçim əlavə edin..."
+            maxlength="60"
+            required
+          />
+          <button type="submit" class="btn-primary">Əlavə et</button>
+        </form>
+
+        <p id="validationMsg" class="validation-msg hidden"></p>
+
+        <div id="optionsList" class="options-list"></div>
+
+        <div id="resultBanner" class="result-banner hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
