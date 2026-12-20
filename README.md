@@ -27,4 +27,4 @@
 Bu layihə əlavə paket və ya backend tələb etmir:
 1. Repozitoriyanı klonlayın və ya faylları yükləyin:
    ```bash
-   git clone [https://github.com/gulya-rasulova/Decision-board.git](https://github.com/gulya-rasulova/Decision-board.git)
+   git clone https://github.com/gulya-rasulova/Decision-board.git
